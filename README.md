@@ -1,14 +1,10 @@
-![sre](https://s2.glbimg.com/NaHtnCf8-f24sZ2OVk9s37mwvbg=/e.glbimg.com/og/ed/f/original/2021/05/03/star-wars-squadrons-lancamento-semana.jpg)
-
-
 # Hi, i'm Raphael!
 [![Github Badge](https://img.shields.io/badge/-Github-000?style=flat-square&logo=Github&logoColor=white&link=https://github.com/fagnerpsantos)](https://github.com/haelz-rps)
 [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/raphael-santos-463a231a1/)](https://www.linkedin.com/in/raphael-santos-463a231a1/)
 
 
 # About me
-I'm currently working on NOS with Devops Engineer. I like learning about Cloud, serverless architect, linux, network, monitoring, observability, microservices, containers, culture devops.
-
+Working as a Cloud Engineer, with a focus on SRE (Site Reliability Engineering). I always bring DevOps best practices to projects. I'm currently working with multiple EKS (AWS) cluster management, using ArgoCD, Crossplane, Terraform/OpenTofu, and the Grafana stack (Loki, Tempo, Mimir), along with Prometheus.
 # Technologies
 ![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python)
 ![Python](https://img.shields.io/badge/-Helm-black?style=flat-square&logo=helm)
