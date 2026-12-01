@@ -4,7 +4,9 @@
 
 
 # About me
-Working as a Cloud Engineer, with a focus on SRE (Site Reliability Engineering). I always bring DevOps best practices to projects. I'm currently working with multiple EKS (AWS) cluster management, using ArgoCD, Crossplane, Terraform/OpenTofu, and the Grafana stack (Loki, Tempo, Mimir), along with Prometheus.
+Site Reliability Engineer with extensive experience operating production Kubernetes and AWS at scale. In recent years I've also worked as a Software Engineer, focusing on software architecture, system design, and cloud infrastructure architecture. Today I use that combined background to build reliable data and ML platforms, applying SRE rigor (SLOs, observability, capacity planning, incident response, and FinOps) to data systems that are usually run with none of it. I also build AI agent-based solutions focused on observability, helping teams detect, investigate, and resolve issues faster.
+ 
+Hands-on across the platform stack (EKS, Crossplane, Istio, Terraform, Prometheus/Mimir/Loki/Tempo) and the data layer (Kafka, Airbyte, AWS Glue, Athena, Amazon SageMaker, Amazon Bedrock, Argo Workflows). Currently designing data infrastructure, with a focus on performance, scalability, availability, and cost.
 # Technologies
 ![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python)
 ![Python](https://img.shields.io/badge/-Helm-black?style=flat-square&logo=helm)
